@@ -6,10 +6,10 @@
 	<title>Ma Page</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-	<header>
-		<h1 class="bg-blue-400 text-xl font-bold text-center py-7">Bienvenue sur ma page</h1>
-		<nav class="bg-blue-200">
+<body class="bg-zinc-900 text-zinc-100">
+	<header >
+		<h1 class="bg-emerald-600 text-white text-xl font-bold text-center py-7">Bienvenue sur ma page</h1>
+		<nav class="bg-emerald-700">
 			<ul class="flex justify-end gap-10 p-4">
 				<li><a href="">Accueil</a></li>
 				<li><a href="">Page 1</a></li>
@@ -18,7 +18,29 @@
 			</ul>
 		</nav>
 	</header>
-	<main>
+	<main class="bg-zinc-800 border border-zinc-700 m-20 p-5">
+		<h2 class="font-bold">Mes passions :</h2>
+		<section class="grid grid-cols-3 gap-4 pt-4">
+			<div class="bg-zinc-900 border border-zinc-700 p-5">
+				<h3 class="text-emerald-400 mb-4">Star Wars</h3>
+				<img src="images/DeathStar2.webp"
+				alt="Star Wars Death star"
+				class="w-full h-48 object-cover">
+			</div>
+
+			<div class="bg-zinc-900 border border-zinc-700 p-5">
+				<h3 class="text-emerald-400 mb-4">Guild Wars 2</h3>
+				<img src="images/gw2.jpg"
+				alt="Guild Wars 2 Engineer"
+				class="w-full h-48 object-cover">
+			</div>
+			<div class="bg-zinc-900 border border-zinc-700 p-5">
+				<h3 class="text-emerald-400 mb-4">Critical Role</h3>
+				<img src="images/critical_role.jpeg"
+				alt="Critical Role Campaign 4"
+				class="w-full h-48 object-cover">
+			</div>
+		</section>
 	</main>
 	<footer>
 		
